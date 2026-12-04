@@ -1,0 +1,10 @@
+# Archivos temporales de Excel (aparecen mientras el modelo está abierto)
+~$*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración local del editor
+.vscode/
